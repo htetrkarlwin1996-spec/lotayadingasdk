@@ -4,7 +4,27 @@ Native Android SDK for generating Lotaya Dinga redeemable gift codes from partne
 
 ## Install
 
-For local development, include the module from this repository or build an AAR:
+Add JitPack to `settings.gradle.kts`:
+
+```kotlin
+dependencyResolutionManagement {
+    repositories {
+        google()
+        mavenCentral()
+        maven("https://jitpack.io")
+    }
+}
+```
+
+Add the SDK dependency to the app module:
+
+```kotlin
+dependencies {
+    implementation("com.github.htetrkarlwin1996-spec:lotayadingasdk:1.0.1")
+}
+```
+
+For local development, you can also build an AAR:
 
 ```sh
 ./gradlew :lotaya-coupon-sdk:assembleRelease
